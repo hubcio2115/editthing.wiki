@@ -11,3 +11,4 @@
 # Useful resources
 * [SQL Course](https://www.preview.planetscale.com/learn/courses/mysql-for-developers/introduction/course-introduction)
 * [Server Components](https://youtu.be/VIwWgV3Lc6s?si=FhY5qEpaWwG7mbga)
+* [T3 Stack tutorial (3h)](https://www.youtube.com/watch?v=YkOSUVzOAA4)
